@@ -1,0 +1,10 @@
+git clone <URL REPOSITORIO>	-> clonar repositorio
+code . 		-> (abrir la carpeta en visual code)
+git checkout <nombre_rama>	-> Nos cambia de rama
+git checkout -b <nombre_rama>	-> Nos crea una rama
+git config --global user.email ""
+git config --global user.name
+git commit -m "Actualizacion de archivos"
+git push origin <rama>
+git fetch origin 	-> Sincornizar cambios
+git pull origin main
